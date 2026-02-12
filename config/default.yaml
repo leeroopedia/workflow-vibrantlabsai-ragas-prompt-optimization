@@ -1,0 +1,32 @@
+# Default configuration for prompt optimization
+#
+# Usage:
+#   python scripts/optimize.py --annotations data.json
+#   (Default values are applied automatically; override via CLI flags)
+
+# Optimizer selection
+optimizer: genetic  # Options: genetic, dspy
+
+# Loss function
+loss: mse  # Options: mse, binary_accuracy, binary_f1
+
+# LLM settings
+model: gpt-4o-mini
+
+# Output
+output_dir: ./optimized_prompts
+
+# --- Genetic Optimizer ---
+genetic:
+  population_size: 3        # Number of candidate prompts per generation
+  num_generations: 3         # Number of evolution cycles
+  sample_size: 12            # Samples per evaluation batch
+
+# --- DSPy Optimizer ---
+dspy:
+  num_candidates: 10         # Number of instruction variants to explore
+  max_bootstrapped_demos: 5  # Max auto-generated few-shot examples
+  max_labeled_demos: 5       # Max human-labeled few-shot examples
+  init_temperature: 1.0      # Exploration temperature
+  auto: light                # Optimization thoroughness: light, medium, heavy
+  seed: 9                    # Random seed for reproducibility

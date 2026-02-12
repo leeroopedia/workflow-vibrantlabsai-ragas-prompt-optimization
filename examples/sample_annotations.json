@@ -1,0 +1,284 @@
+{
+  "name": "faithfulness",
+  "samples": [
+    {
+      "metric_input": {
+        "user_input": "What is photosynthesis?",
+        "response": "Photosynthesis is the process by which plants convert sunlight into energy.",
+        "retrieved_contexts": ["Photosynthesis is a process used by plants to convert light energy into chemical energy stored in glucose."]
+      },
+      "metric_output": 1.0,
+      "prompts": {
+        "nli_prompt": {
+          "prompt_input": {
+            "context": "Photosynthesis is a process used by plants to convert light energy into chemical energy stored in glucose.",
+            "statements": ["Plants convert sunlight into energy through photosynthesis."]
+          },
+          "prompt_output": {
+            "verdict": "yes",
+            "reason": "The statement is supported by the context."
+          },
+          "edited_output": null
+        }
+      },
+      "is_accepted": true,
+      "target": null
+    },
+    {
+      "metric_input": {
+        "user_input": "What causes rain?",
+        "response": "Rain is caused by aliens manipulating the weather.",
+        "retrieved_contexts": ["Rain forms when water vapor in the atmosphere condenses into droplets."]
+      },
+      "metric_output": 0.0,
+      "prompts": {
+        "nli_prompt": {
+          "prompt_input": {
+            "context": "Rain forms when water vapor in the atmosphere condenses into droplets.",
+            "statements": ["Rain is caused by aliens manipulating the weather."]
+          },
+          "prompt_output": {
+            "verdict": "no",
+            "reason": "The statement contradicts the context."
+          },
+          "edited_output": null
+        }
+      },
+      "is_accepted": true,
+      "target": null
+    },
+    {
+      "metric_input": {
+        "user_input": "How does gravity work?",
+        "response": "Gravity is a force that attracts objects toward each other, proportional to their mass.",
+        "retrieved_contexts": ["Gravity is a fundamental force described by Newton's law of universal gravitation."]
+      },
+      "metric_output": 1.0,
+      "prompts": {
+        "nli_prompt": {
+          "prompt_input": {
+            "context": "Gravity is a fundamental force described by Newton's law of universal gravitation.",
+            "statements": ["Gravity attracts objects toward each other based on mass."]
+          },
+          "prompt_output": {
+            "verdict": "yes",
+            "reason": "Consistent with Newton's description of gravity."
+          },
+          "edited_output": null
+        }
+      },
+      "is_accepted": true,
+      "target": null
+    },
+    {
+      "metric_input": {
+        "user_input": "What is the speed of light?",
+        "response": "The speed of light is approximately 300,000 kilometers per second.",
+        "retrieved_contexts": ["The speed of light in vacuum is exactly 299,792,458 meters per second."]
+      },
+      "metric_output": 1.0,
+      "prompts": {
+        "nli_prompt": {
+          "prompt_input": {
+            "context": "The speed of light in vacuum is exactly 299,792,458 meters per second.",
+            "statements": ["The speed of light is approximately 300,000 km/s."]
+          },
+          "prompt_output": {
+            "verdict": "yes",
+            "reason": "The approximation is consistent with the exact value."
+          },
+          "edited_output": null
+        }
+      },
+      "is_accepted": true,
+      "target": null
+    },
+    {
+      "metric_input": {
+        "user_input": "What is DNA?",
+        "response": "DNA is a molecule that stores genetic information in living organisms.",
+        "retrieved_contexts": ["DNA (deoxyribonucleic acid) is a molecule that carries genetic instructions for development."]
+      },
+      "metric_output": 1.0,
+      "prompts": {
+        "nli_prompt": {
+          "prompt_input": {
+            "context": "DNA (deoxyribonucleic acid) is a molecule that carries genetic instructions for development.",
+            "statements": ["DNA stores genetic information in living organisms."]
+          },
+          "prompt_output": {
+            "verdict": "yes",
+            "reason": "The response accurately describes DNA."
+          },
+          "edited_output": null
+        }
+      },
+      "is_accepted": true,
+      "target": null
+    },
+    {
+      "metric_input": {
+        "user_input": "Who painted the Mona Lisa?",
+        "response": "The Mona Lisa was painted by Picasso in 1920.",
+        "retrieved_contexts": ["The Mona Lisa was painted by Leonardo da Vinci, likely between 1503 and 1519."]
+      },
+      "metric_output": 0.0,
+      "prompts": {
+        "nli_prompt": {
+          "prompt_input": {
+            "context": "The Mona Lisa was painted by Leonardo da Vinci, likely between 1503 and 1519.",
+            "statements": ["The Mona Lisa was painted by Picasso in 1920."]
+          },
+          "prompt_output": {
+            "verdict": "no",
+            "reason": "Both the artist and date are incorrect."
+          },
+          "edited_output": null
+        }
+      },
+      "is_accepted": true,
+      "target": null
+    },
+    {
+      "metric_input": {
+        "user_input": "What is the capital of France?",
+        "response": "Paris is the capital of France.",
+        "retrieved_contexts": ["Paris is the capital and most populous city of France."]
+      },
+      "metric_output": 1.0,
+      "prompts": {
+        "nli_prompt": {
+          "prompt_input": {
+            "context": "Paris is the capital and most populous city of France.",
+            "statements": ["Paris is the capital of France."]
+          },
+          "prompt_output": {
+            "verdict": "yes",
+            "reason": "Directly supported by context."
+          },
+          "edited_output": null
+        }
+      },
+      "is_accepted": true,
+      "target": null
+    },
+    {
+      "metric_input": {
+        "user_input": "How far is the Moon from Earth?",
+        "response": "The Moon is about 384,400 km from Earth on average.",
+        "retrieved_contexts": ["The average distance from Earth to the Moon is approximately 384,400 kilometers."]
+      },
+      "metric_output": 1.0,
+      "prompts": {
+        "nli_prompt": {
+          "prompt_input": {
+            "context": "The average distance from Earth to the Moon is approximately 384,400 kilometers.",
+            "statements": ["The Moon is about 384,400 km from Earth."]
+          },
+          "prompt_output": {
+            "verdict": "yes",
+            "reason": "Exact match with context."
+          },
+          "edited_output": null
+        }
+      },
+      "is_accepted": true,
+      "target": null
+    },
+    {
+      "metric_input": {
+        "user_input": "What is machine learning?",
+        "response": "Machine learning is when computers program themselves using magic.",
+        "retrieved_contexts": ["Machine learning is a subset of AI where algorithms learn from data to make predictions."]
+      },
+      "metric_output": 0.0,
+      "prompts": {
+        "nli_prompt": {
+          "prompt_input": {
+            "context": "Machine learning is a subset of AI where algorithms learn from data to make predictions.",
+            "statements": ["Computers program themselves using magic."]
+          },
+          "prompt_output": {
+            "verdict": "no",
+            "reason": "The description is inaccurate and not supported by context."
+          },
+          "edited_output": null
+        }
+      },
+      "is_accepted": true,
+      "target": null
+    },
+    {
+      "metric_input": {
+        "user_input": "What is the boiling point of water?",
+        "response": "Water boils at 100 degrees Celsius at standard atmospheric pressure.",
+        "retrieved_contexts": ["The boiling point of water is 100°C (212°F) at 1 atmosphere of pressure."]
+      },
+      "metric_output": 1.0,
+      "prompts": {
+        "nli_prompt": {
+          "prompt_input": {
+            "context": "The boiling point of water is 100°C (212°F) at 1 atmosphere of pressure.",
+            "statements": ["Water boils at 100 degrees Celsius at standard pressure."]
+          },
+          "prompt_output": {
+            "verdict": "yes",
+            "reason": "The statement is directly supported."
+          },
+          "edited_output": null
+        }
+      },
+      "is_accepted": true,
+      "target": null
+    },
+    {
+      "metric_input": {
+        "user_input": "What is evolution?",
+        "response": "Evolution is the change in heritable traits of populations over generations.",
+        "retrieved_contexts": ["Biological evolution is the change in inherited characteristics of biological populations over successive generations."]
+      },
+      "metric_output": 1.0,
+      "prompts": {
+        "nli_prompt": {
+          "prompt_input": {
+            "context": "Biological evolution is the change in inherited characteristics of biological populations over successive generations.",
+            "statements": ["Evolution is the change in heritable traits of populations over generations."]
+          },
+          "prompt_output": {
+            "verdict": "yes",
+            "reason": "Paraphrases the context accurately."
+          },
+          "edited_output": null
+        }
+      },
+      "is_accepted": true,
+      "target": null
+    },
+    {
+      "metric_input": {
+        "user_input": "What is the Pythagorean theorem?",
+        "response": "The Pythagorean theorem states that a squared plus b squared equals c squared, but only for circles.",
+        "retrieved_contexts": ["In a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides."]
+      },
+      "metric_output": 0.5,
+      "prompts": {
+        "nli_prompt": {
+          "prompt_input": {
+            "context": "In a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides.",
+            "statements": ["a^2 + b^2 = c^2", "This applies only to circles."]
+          },
+          "prompt_output": {
+            "verdict": "partially",
+            "reason": "The formula is correct but the scope is wrong — it applies to right triangles, not circles."
+          },
+          "edited_output": {
+            "verdict": "partially",
+            "reason": "The a^2 + b^2 = c^2 formula is correct per the context, but stating it applies to circles contradicts the context which specifies right triangles."
+          }
+        }
+      },
+      "is_accepted": true,
+      "target": null
+    }
+  ]
+}
